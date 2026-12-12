@@ -17,7 +17,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Terraform Module Releaser
         id: releaser
-        uses: terraform-module-releaser-sandbox/e2e-action-mxju0guk63fc@57b69a44f42c8d9d09582501887f3f914d947e8d
+        uses: terraform-module-releaser-sandbox/e2e-action-mxju5wnqed03@9073a57f09dff6cf8a29216c90c9898a75ddac94
         with:
           module-ref-mode: "sha"
           use-ssh-source-format: "true"
