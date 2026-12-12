@@ -1,4 +1,4 @@
 variable "bucket" {
   type        = string
-  description = "Name of the bucket (52ecd708-737f-46f2-861a-159411080b96)"
+  description = "Name of the bucket (78eebdf2-5f3a-4ebe-93c8-4ac08c50110c)"
 }
